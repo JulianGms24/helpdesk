@@ -1,0 +1,100 @@
+/* VARIABLES BASE */
+:root {
+    --background: #ffffff;
+    --text: #1a1a1a;
+    --primary: #0d6efd;
+    --secondary: #f1f3f5;
+    --border: #e0e0e0;
+    --card: #ffffff;
+    --muted: #6c757d;
+}
+
+/* MODO OSCURO (OPCIONAL) */
+.dark {
+    --background: #1a1a1a;
+    --text: #ffffff;
+    --card: #2a2a2a;
+}
+
+/* GENERAL */
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background-color: var(--secondary);
+    height: 100vh;
+    padding: 20px;
+}
+
+/* CARDS */
+.card {
+    background-color: var(--card);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* INPUTS */
+input, textarea, select {
+    background-color: #f3f3f5;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* PRIORIDADES */
+.prioridad-alta {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.prioridad-media {
+    color: #ffc107;
+}
+
+.prioridad-baja {
+    color: #198754;
+}
+
+/* ESTADOS */
+.estado-pendiente {
+    color: gray;
+}
+
+.estado-enproceso {
+    color: #0d6efd;
+}
+
+.estado-resuelto {
+    color: #198754;
+}
+
+.estado-cerrado {
+    color: black;
+}
+
+/* TABLAS */
+.table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}

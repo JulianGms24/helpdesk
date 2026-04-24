@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+
+    <title>{{ config('app.name', 'HelpDesk') }}</title>
+
+    <!-- CSS PERSONAL -->
+    <link rel="stylesheet" href="{{ asset('css/styles.css') }}">
+</head>
+
+<body class="font-sans antialiased">
+    <div class="min-h-screen">
+
+        <!-- NAVBAR -->
+        @include('layouts.navigation')
+
+        <!-- HEADER (OPCIONAL) -->
+        @isset($header)
+            <header class="shadow">
+                <div class="container">
+                    {{ $header }}
+                </div>
+            </header>
+        @endisset
+
+        <!-- CONTENIDO -->
+        <main class="container mt-4">
+            {{ $slot }}
+        </main>
+
+    </div>
+</body>
+</html>
